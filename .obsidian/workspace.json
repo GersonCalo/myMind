@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "1a9329deb8dd8660",
+    "type": "split",
+    "children": [
+      {
+        "id": "362736c89ce85e76",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "410aa6fb27e23f5d",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "79476ca0cc21d91d",
+    "type": "split",
+    "children": [
+      {
+        "id": "3827ac3df66c2c2f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf966a822a47a716",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "3e185be3b7be576e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "7513816caed0f517",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a13b49f6d0fe2309",
+    "type": "split",
+    "children": [
+      {
+        "id": "221f6a1325fe127f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "06adbff53a8e081d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "00ff664a27cde652",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "c77462ba2b012897",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9728332d34775896",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "d358ea16f1acea85",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "410aa6fb27e23f5d",
+  "lastOpenFiles": [
+    "wiki/fuentes/java-secure-coding-guidelines-oracle.md",
+    "wiki/conceptos/control-de-acceso.md",
+    "wiki/conceptos/jni.md",
+    "wiki/conceptos/deserializacion.md",
+    "wiki/conceptos/inyeccion.md",
+    "wiki/conceptos/inmutabilidad.md",
+    "wiki/conceptos/serializacion.md",
+    "wiki/conceptos/seguridad-en-software.md",
+    "raw/java-secure-coding-guidelines-oracle.md",
+    "raw/java-core-libraries-oracle-2021.md",
+    "wiki/conceptos/java.md",
+    "wiki/fuentes/java-core-libraries-oracle-2021.md",
+    "AGENTS.md",
+    "Clippings/Core Libraries.md",
+    "wiki/log.md",
+    "Clippings",
+    "Bienvenido.md",
+    "wiki/exploraciones",
+    "wiki/entidades",
+    "wiki/conceptos",
+    "wiki/fuentes",
+    "wiki/index.md",
+    "wiki",
+    "raw"
+  ]
+}
