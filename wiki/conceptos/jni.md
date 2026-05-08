@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [java, jni, native-code, seguridad]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [java, jni, native-code, seguridad, clean-code]
 ---
 
 # JNI (Java Native Interface)
@@ -103,5 +103,5 @@ public final class NativeMethodWrapper {
 
 ## Véase también
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
 - [[conceptos/java]]
-- [[conceptos/programacion-segura]]

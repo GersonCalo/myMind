@@ -1,7 +1,7 @@
 ---
 tipo: fuente
 creado: 2026-05-07
-actualizado: 2026-05-07
+actualizado: 2026-05-08
 fuentes: []
 etiquetas: [java, core-libraries, jdk-21, oracle-documentation]
 ---
@@ -84,5 +84,12 @@ Las core libraries consisten en clases utilizadas por muchas partes del JDK, con
 - Java API for XML Processing (sección incompleta en la fuente)
 
 ## Conexiones con conceptos existentes
-- Relacionado con: [[conceptos/java]], [[conceptos/lenguajes-de-programacion]], [[conceptos/api]]
-- Posibles entidades: [[entidades/oracle]], [[entidades/java-se-21]]
+- Relacionado con: [[conceptos/java]], [[conceptos/seguridad-en-software]]
+- **Serialization Filtering** → [[conceptos/serializacion]], [[conceptos/deserializacion]]
+- **FFM API** → alternativa moderna a [[conceptos/jni]]
+- **Process API** → relevante para [[conceptos/inyeccion]] (command line injection)
+- **Java Logging** → relevante para seguridad (Guideline 2-2: no loguear datos sensibles)
+- **Concurrency** → relacionado con [[conceptos/inmutabilidad]] (thread-safety)
+- **RMI Security** → relacionado con [[conceptos/deserializacion]]
+- **Clean Code**: Las core libraries bien diseñadas son ejemplo de [[conceptos/codigo-limpio]] aplicado a nivel de plataforma — APIs con interfaces coherentes (Guideline 0-6: Encapsulate)
+- Entidades: [[entidades/oracle]]

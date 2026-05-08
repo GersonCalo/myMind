@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [seguridad, java, desarrollo]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [seguridad, java, desarrollo, clean-code]
 ---
 
 # Seguridad en Software
@@ -53,7 +53,26 @@ Código debe ejecutarse con los mínimos permisos necesarios para funcionar. Est
 5. Documentar información de seguridad en APIs
 6. Evitar duplicación de código y datos
 
+## Seguridad y Código Limpio
+
+Varios principios de seguridad coinciden directamente con principios de [[codigo-limpio]], reforzando que el clean code no es solo mantenibilidad — es también seguridad:
+
+| Principio de seguridad (Oracle) | Principio de clean code |
+|---|---|
+| **0-2: Avoid duplication** — código duplicado causa inconsistencia cuando cambios no se aplican a todas las copias | El código limpio **no contiene duplicación** — cada cambio en código duplicado requiere recordar cada instancia |
+| **0-0: Prefer obviously no flaws** — no debe requerir lógica clever para verificar que es seguro | El código limpio **es obvio para otros programadores** |
+| **0-6: Encapsulate** — campos private, accessors evitados, interfaces coherentes | El código limpio tiene un **número mínimo de clases y partes móviles** |
+| **6-1: Prefer immutability** — objetos inmutables previenen modificaciones inesperadas | Menos estado mutable = menos bugs = código más limpio |
+
+> "Retrofitting security into existing APIs is more difficult and error-prone." — Oracle Guideline 0-1
+
+Esto es [[deuda-tecnica]] aplicada a seguridad: posponer seguridad = acumular interés que ralentiza el desarrollo futuro. Cada code smell es también un potencial vector de ataque o punto ciego de seguridad.
+
 ## Véase también
 - [[conceptos/java]]
-- [[conceptos/programacion-segura]]
+- [[conceptos/codigo-limpio]]
+- [[conceptos/deuda-tecnica]]
+- [[conceptos/refactorizacion]]
+- [[conceptos/code-smells]]
 - [[fuentes/java-secure-coding-guidelines-oracle]]
+- [[fuentes/refactoring-guru]]

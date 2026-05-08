@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [java, inmutabilidad, diseño]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [java, inmutabilidad, diseño, clean-code]
 ---
 
 # Inmutabilidad
@@ -87,7 +87,12 @@ Set<String> set = Set.of("x", "y", "z");
 Map<String, Integer> map = Map.of("key", 1);
 ```
 
+## Inmutabilidad y código limpio
+
+La inmutabilidad también es un habilitador de [[codigo-limpio]]: menos estado mutable = menos partes móviles que mantener en la cabeza = menos bugs. Los objetos inmutables son inherentemente thread-safe y no requieren copias defensivas, reduciendo la cantidad de código.
+
 ## Véase también
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
 - [[conceptos/java]]
-- [[conceptos/programacion-segura]]
+- [[conceptos/serializacion]]

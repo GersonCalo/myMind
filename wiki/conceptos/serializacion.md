@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [java, serializacion, seguridad]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [java, serializacion, seguridad, clean-code]
 ---
 
 # Serialización
@@ -72,4 +72,5 @@ private void readObject(ObjectInputStream in) {
 ## Véase también
 - [[conceptos/deserializacion]]
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
 - [[conceptos/java]]

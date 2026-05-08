@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [java, seguridad, permisos, acceso]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [java, seguridad, permisos, acceso, clean-code]
 ---
 
 # Control de Acceso
@@ -85,5 +85,5 @@ Requieren extrema precaución:
 
 ## Véase también
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
 - [[conceptos/java]]
-- [[conceptos/modulos-java]]

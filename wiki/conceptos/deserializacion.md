@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [java, deserializacion, seguridad, vulnerabilidades]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [java, deserializacion, seguridad, vulnerabilidades, clean-code]
 ---
 
 # Deserialización
@@ -113,4 +113,5 @@ class Impl {
 ## Véase también
 - [[conceptos/serializacion]]
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
 - [[conceptos/java]]

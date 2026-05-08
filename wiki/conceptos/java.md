@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-core-libraries-oracle-2021]]", "[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [lenguaje-de-programacion, plataforma, oracle]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-core-libraries-oracle-2021]]", "[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [lenguaje-de-programacion, plataforma, oracle, clean-code]
 ---
 
 # Java
@@ -24,6 +24,7 @@ Java es un lenguaje de programación orientado a objetos y una plataforma de com
 - **JVM** (Java Virtual Machine): Máquina virtual que ejecuta bytecode Java
 
 ## Bibliotecas core
+
 Java incluye un amplio conjunto de bibliotecas estándar (core libraries) que proporcionan funcionalidad esencial:
 
 - **Java Collections Framework**: Arquitectura unificada para colecciones de objetos
@@ -33,8 +34,8 @@ Java incluye un amplio conjunto de bibliotecas estándar (core libraries) que pr
 - **Java Logging**: Sistema de registro de eventos
 - **Java Preferences API**: Gestión de preferencias de aplicación
 - **Java Process API**: Gestión de procesos del sistema operativo
-- **Foreign Function & Memory API**: Interoperación con código nativo
-- **Serialization Filtering**: Protección contra vulnerabilidades de deserialización
+- **Foreign Function & Memory API (FFM)**: Interoperación con código nativo sin JNI (ver [[conceptos/jni]])
+- **Serialization Filtering**: Protección contra vulnerabilidades de deserialización (ver [[conceptos/serializacion]])
 - **Internationalization (i18n)**: Soporte para múltiples idiomas y regiones
 
 ## Ediciones
@@ -56,15 +57,18 @@ Java incluye un amplio conjunto de bibliotecas estándar (core libraries) que pr
 - **Lenguajes relacionados**: Kotlin, Scala, Groovy, Clojure (ejecutan en JVM)
 - **Frameworks populares**: Spring, Hibernate, Struts, JavaServer Faces
 
+## Java y principios de código limpio
+
+Java como lenguaje y plataforma refuerza varios principios de [[codigo-limpio]] y [[seguridad-en-software]]:
+
+- El **type system** y **bounds checking** eliminan clases enteras de bugs (buffer overflows) — menos bugs = código más limpio
+- Las **colecciones inmutables** (`List.of()`) y la **inmutabilidad** (Guideline 6-1) alinean con el principio de mínimas partes móviles
+- **PreparedStatement** (anti-SQL injection) es un ejemplo de diseño que hace el código obviamente seguro
+
 ## Véase también
-- [[conceptos/java-collections-framework]]
-- [[conceptos/java-nio]]
-- [[conceptos/java-networking]]
-- [[conceptos/concurrencia]]
-- [[conceptos/foreign-function-memory]]
-- [[conceptos/scoped-values]]
-- [[conceptos/core-libraries]]
 - [[conceptos/seguridad-en-software]]
+- [[conceptos/codigo-limpio]]
+- [[conceptos/refactorizacion]]
 - [[conceptos/serializacion]]
 - [[conceptos/deserializacion]]
 - [[conceptos/inmutabilidad]]
@@ -72,4 +76,3 @@ Java incluye un amplio conjunto de bibliotecas estándar (core libraries) que pr
 - [[conceptos/jni]]
 - [[conceptos/control-de-acceso]]
 - [[entidades/oracle]]
-- [[entidades/openjdk]]

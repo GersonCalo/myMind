@@ -1,7 +1,7 @@
 ---
 tipo: fuente
 creado: 2026-05-07
-actualizado: 2026-05-07
+actualizado: 2026-05-08
 fuentes: []
 etiquetas: [java, seguridad, coding-guidelines, oracle, mejores-practicas]
 ---
@@ -128,6 +128,7 @@ Guía comprehensiva de Oracle con lineamientos de codificación segura para Java
 - **Manejar excepciones**: Native code debe checkear excepciones Java explícitamente
 
 ## Conexiones con conceptos existentes
-- Relacionado con: [[conceptos/java]], [[conceptos/seguridad-en-software]], [[conceptos/programacion-segura]]
-- Conceptos nuevos a crear: [[conceptos/serializacion]], [[conceptos/inmutabilidad]], [[conceptos/inyeccion]], [[conceptos/deserializacion]], [[conceptos/jni]], [[conceptos/control-de-acceso]]
+- Relacionado con: [[conceptos/java]], [[conceptos/seguridad-en-software]]
+- Validación cruzada con clean code: [[conceptos/codigo-limpio]], [[conceptos/deuda-tecnica]], [[conceptos/refactorizacion]], [[conceptos/code-smells]]
+- Conceptos de seguridad: [[conceptos/serializacion]], [[conceptos/inmutabilidad]], [[conceptos/inyeccion]], [[conceptos/deserializacion]], [[conceptos/jni]], [[conceptos/control-de-acceso]]
 - Entidades: [[entidades/oracle]]

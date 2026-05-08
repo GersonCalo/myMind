@@ -1,9 +1,9 @@
 ---
 tipo: concepto
 creado: 2026-05-07
-actualizado: 2026-05-07
-fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]"]
-etiquetas: [seguridad, inyeccion, vulnerabilidades]
+actualizado: 2026-05-08
+fuentes: ["[[fuentes/java-secure-coding-guidelines-oracle]]", "[[fuentes/refactoring-guru]]"]
+etiquetas: [seguridad, inyeccion, vulnerabilidades, clean-code]
 ---
 
 # Inyección
@@ -60,6 +60,8 @@ stmt.setString(1, userInput);
 4. **Usar bibliotecas probadas**: No código ad hoc para formatting
 5. **Sanitizar en el contexto correcto**: HTML, XML, SQL tienen necesidades diferentes
 
+Estos principios son una manifestación concreta de [[codigo-limpio]]: usar `PreparedStatement` en vez de concatenar strings hace el código más obvio y menos propenso a errores.
+
 ## APIs que pueden ejecutar código no confiable
 
 - Scripting API (`javax.script`)
@@ -73,5 +75,5 @@ stmt.setString(1, userInput);
 
 ## Véase también
 - [[conceptos/seguridad-en-software]]
-- [[conceptos/validacion-de-inputs]]
-- [[conceptos/programacion-segura]]
+- [[conceptos/codigo-limpio]]
+- [[conceptos/serializacion]]
